@@ -50,21 +50,12 @@ def download_file(filename, retries=3):
     for attempt in range(1, retries + 1):
         try:
             print(f"\nDownloading: {filename}")
+            # Keep urllib's default User-Agent: the CDN returns 403 for a
+            # spoofed browser User-Agent and for unknown custom ones.
             request = Request(
                 url,
                 headers={
-                    "User-Agent": (
-                        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                        "AppleWebKit/537.36 (KHTML, like Gecko) "
-                        "Chrome/131.0.0.0 Safari/537.36"
-                    ),
-                    "Referer": (
-                        "https://www.consumerfinance.gov/foia-requests/"
-                        "foia-electronic-reading-room/"
-                        "cfpb-consumer-complaint-database-narratives-archive/"
-                    ),
                     "Accept": "application/zip,application/octet-stream,*/*",
-                    "Accept-Language": "en-US,en;q=0.9",
                 }
             )
 
