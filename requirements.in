@@ -1,0 +1,16 @@
+pyspark==4.3.0
+scikit-learn==1.9.1
+pandas==2.3.3
+pyarrow==26.0.1
+joblib
+psutil
+
+torch==2.6.0
+sentence-transformers==6.3.0
+
+llama-index-core==0.14.26
+llama-index-embeddings-huggingface
+ollama
+
+streamlit==1.68.0
+matplotlib==3.11.2

@@ -1,0 +1,21 @@
+KNOWLEDGE BASE: BANK ACCOUNT PROBLEMS
+Source: Consumer Financial Protection Bureau (CFPB), United States
+Purpose: General guidance for customer-support assistance.
+
+ACCOUNT ACCESS AND SERVICING
+- For account access, servicing, or account-status problems, contact the financial institution through its official website, app, or verified phone number.
+- Describe the specific issue and provide only the information reasonably needed to identify the account.
+- Never share passwords, one-time passcodes, PINs, or full security credentials in an ordinary support message.
+- Keep relevant statements, notices, transaction records, and correspondence.
+
+ACCOUNT CLOSURE
+- If a bank closes an account, the consumer can ask the bank for an explanation and ask how any remaining funds can be accessed.
+- A consumer may be reported to checking-account reporting companies in some circumstances.
+- Consumers can request information in their checking-account reports and dispute information they believe is inaccurate with the reporting company and the company that supplied it.
+- Do not assume that an account closure was unlawful or that the bank must reopen the account.
+
+RESPONSE GUIDANCE
+A useful response should identify whether the problem concerns access, servicing, closure, or remaining funds. Recommend asking the bank for the account status, the reason for the action where available, and instructions for accessing any remaining balance. Do not promise account reinstatement.
+
+Source:
+CFPB: https://www.consumerfinance.gov/ask-cfpb/will-it-hurt-my-credit-if-my-bank-or-credit-union-closed-my-checking-account-en-1819/

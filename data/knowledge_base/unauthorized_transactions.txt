@@ -1,0 +1,20 @@
+KNOWLEDGE BASE: UNAUTHORIZED BANK TRANSACTIONS
+Source: Consumer Financial Protection Bureau (CFPB), United States
+Purpose: General guidance for customer-support assistance.
+
+WHEN A CONSUMER IDENTIFIES A TRANSACTION THEY DID NOT AUTHORIZE
+- Notify the bank, credit union, or payment provider promptly through its official fraud-reporting channel.
+- Identify the transaction date, amount, merchant or recipient as shown, and any relevant reference number.
+- Ask the institution how to report the transaction formally and request a review.
+- Consider steps to secure the account, such as changing credentials through the official app or website and reviewing other recent activity.
+- Keep copies of statements, notices, dispute submissions, and communications.
+- Certain electronic fund transfers may have protections under federal law. Applicable rights, procedures, and deadlines depend on the payment type and circumstances.
+
+IMPORTANT DISTINCTION
+A transaction the consumer did not authorize is not necessarily the same as a payment the consumer personally authorized after being deceived by a scammer. Do not assume the legal classification. Encourage the consumer to explain exactly what happened to the institution.
+
+RESPONSE GUIDANCE
+Do not promise provisional credit, reimbursement, or a particular investigation outcome. Recommend prompt reporting, account-security steps, and retention of evidence.
+
+Source:
+CFPB: https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/

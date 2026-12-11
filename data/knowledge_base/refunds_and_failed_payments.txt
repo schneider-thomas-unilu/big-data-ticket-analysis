@@ -1,0 +1,22 @@
+KNOWLEDGE BASE: REFUNDS AND FAILED OR INCORRECT PAYMENTS
+Source scope: General United States consumer-finance guidance
+Purpose: General customer-support assistance.
+
+REFUND NOT RECEIVED
+- Identify the original payment method, merchant or provider, payment date, amount, and any refund confirmation or reference.
+- Contact the merchant or provider that initiated the refund and ask whether it was issued, when it was processed, and which payment method was used.
+- If the refund was reportedly processed but has not appeared, contact the card issuer, bank, or payment provider through official channels and ask what information is needed to trace it.
+- Keep receipts, order confirmations, refund notices, statements, and support correspondence.
+- Do not promise that a refund will be issued or specify an unsupported posting timeframe.
+
+FAILED OR INCORRECT PAYMENT
+- Identify whether the payment failed, was duplicated, was sent for the wrong amount, or went to an unintended recipient.
+- Contact the relevant merchant, payment provider, or financial institution and request a review.
+- Provide the transaction date, amount, reference number, and supporting evidence where available.
+- If the payment may be fraudulent or unauthorized, use the relevant fraud-reporting guidance instead.
+
+RESPONSE GUIDANCE
+Do not use refund advice for every transaction complaint. First determine whether the consumer is waiting for a refund, disputing a charge, reporting a duplicate payment, or describing an unauthorized transaction.
+
+Source:
+CFPB consumer tools: https://www.consumerfinance.gov/consumer-tools/

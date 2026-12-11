@@ -1,0 +1,21 @@
+KNOWLEDGE BASE: FRAUD AND SCAMS
+Source scope: United States consumer-finance guidance
+Purpose: General customer-support assistance.
+
+WHEN A CONSUMER SUSPECTS A SCAM
+- If money may have been sent to a scammer, contact the bank, payment provider, or money-transfer company immediately using its official website, app, or verified phone number.
+- Explain how the payment was made, when it occurred, the amount, and whether the consumer personally authorized it.
+- Ask whether the payment can be stopped, recalled, disputed, or otherwise reviewed. Do not promise recovery.
+- Preserve receipts, transaction references, messages, emails, and other relevant evidence.
+- Consumers may report scams to the Federal Trade Commission (FTC). Depending on the circumstances, they may also contact law enforcement or another relevant authority.
+- Use official websites and verified contact details. Do not use contact details supplied in suspicious messages.
+
+IMPORTANT DISTINCTION
+A payment personally authorized by a consumer after being deceived may be treated differently from a transaction the consumer did not authorize. The payment method and facts matter. Do not automatically classify every scam-related payment as an unauthorized electronic fund transfer.
+
+RESPONSE GUIDANCE
+A useful response should ask the consumer to contact the payment provider promptly, explain the payment method and circumstances, request a review of available options, and retain evidence. Do not guarantee reimbursement or claim an investigation has begun.
+
+Sources:
+CFPB fraud-alert guidance: https://www.consumerfinance.gov/ask-cfpb/what-is-a-fraud-alert-en-1777/
+FTC: https://www.ftc.gov/

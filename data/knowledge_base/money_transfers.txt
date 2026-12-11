@@ -1,0 +1,17 @@
+KNOWLEDGE BASE: MONEY TRANSFERS
+Source: Consumer Financial Protection Bureau (CFPB), United States
+Purpose: General guidance for customer-support assistance.
+
+PROBLEMS WITH A MONEY TRANSFER
+- Contact the transfer company or financial institution as soon as possible using official channels.
+- Keep the receipt, confirmation message, transaction reference, date, amount, sender and recipient details, and relevant communications.
+- Ask the company to trace or review the transfer and explain its current status.
+- Depending on the payment method, timing, and circumstances, cancellation, correction, or a refund may be possible.
+- Some eligible international money transfers may have specific cancellation and error-resolution protections.
+- Do not promise that a transfer can be canceled, traced successfully, or refunded.
+
+RESPONSE GUIDANCE
+First identify the transfer type and whether it is pending, delayed, completed, sent to the wrong recipient, or suspected to be fraudulent. Recommend contacting the sending or receiving provider as appropriate and requesting a trace or review. Ask the consumer to retain transaction evidence.
+
+Source:
+CFPB: https://www.consumerfinance.gov/consumer-tools/sending-money/
