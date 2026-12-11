@@ -7,6 +7,15 @@ import joblib
 import pandas as pd
 import psutil
 
+import sys
+from pathlib import Path
+
+# Add project src directory to Python path
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+SRC_DIR = PROJECT_ROOT / "src"
+
+sys.path.insert(0, str(SRC_DIR))
+
 from sklearn.metrics import (
     accuracy_score,
     precision_recall_fscore_support
@@ -24,7 +33,7 @@ from models.customer_support_rag import (
 # CONFIGURATION
 # --------------------------------------------------
 
-TEST_DATA_PATH = "data/processed/evaluation_dataset.csv"
+TEST_DATA_PATH = "data/train_test/evaluation_dataset.csv"
 
 RESULTS_PATH = "results"
 
@@ -39,7 +48,7 @@ RESPONSE_COMPARISON_PATH = (
 )
 
 RESPONSE_DATA_PATH = (
-    "data/processed/premade_response_training_labels.csv"
+    "data/train_test/premade_response_training_labels.csv"
 )
 
 PREDICTIONS_PATH = (

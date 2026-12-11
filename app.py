@@ -44,14 +44,17 @@ st.markdown(
 # FILE PATHS
 # ==================================================
 
-CATEGORY_MODEL_PATH = "results/traditional_ml_classifier.joblib"
-SENTIMENT_MODEL_PATH = "results/traditional_ml_sentiment.joblib"
-URGENCY_MODEL_PATH = "results/traditional_ml_urgency.joblib"
-ROUTING_MODEL_PATH = "results/traditional_ml_routing.joblib"
-RESPONSE_MODEL_PATH = "results/traditional_ml_response.joblib"
+RESULTS_DIR = PROJECT_DIR / "results"
+TRAINING_DIR = PROJECT_DIR / "data" / "train_test"
+
+CATEGORY_MODEL_PATH = RESULTS_DIR / "traditional_ml_classifier.joblib"
+SENTIMENT_MODEL_PATH = RESULTS_DIR / "traditional_ml_sentiment.joblib"
+URGENCY_MODEL_PATH = RESULTS_DIR / "traditional_ml_urgency.joblib"
+ROUTING_MODEL_PATH = RESULTS_DIR / "traditional_ml_routing.joblib"
+RESPONSE_MODEL_PATH = RESULTS_DIR / "traditional_ml_response.joblib"
 
 RESPONSE_DATA_PATH = (
-    "data/processed/premade_response_training_labels.csv"
+    TRAINING_DIR / "premade_response_training_labels.csv"
 )
 
 

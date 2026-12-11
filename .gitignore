@@ -1,13 +1,21 @@
-results/
-data/raw/
-data/processed/
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
 *.py[cod]
-*.joblib
-*.pkl
+
+# Data
+data/raw/
+data/processed/
+
+# Model results
+results/
+
+# Spark
 spark-warehouse/
 metastore_db/
-.env
-.DS_Store
-Thumbs.db
+
+# Saved models
+*.joblib
+*.pkl
